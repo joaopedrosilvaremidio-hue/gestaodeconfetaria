@@ -1,0 +1,19 @@
+{
+  "name": "Doce Gestão",
+  "short_name": "Doce Gestão",
+  "description": "Gestão para confeitaria",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#173b1c",
+  "theme_color": "#173b1c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
